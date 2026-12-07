@@ -1,3 +1,4 @@
+<!-- <i class="fa-solid fa-basket-shopping"></i> -->
 # Walmart Retail Sales Analysis & Dashboard
 
 ![Walmart Analysis Dashboard](Walmart%20Analysis%20Dashboard.jpg)
